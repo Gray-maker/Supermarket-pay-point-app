@@ -1,5 +1,3 @@
-# CCS 3211 - Lab Assignment 1
-
 ## Miami Supermarket Pay-Point
 
 This Android Studio project implements the requirements in the lab assignment:
